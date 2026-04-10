@@ -1,0 +1,34 @@
+{
+  "name": "nutanix-command-center-agents",
+  "version": "1.0.0",
+  "description": "Mac Mini agents for Suzanne's Nutanix Command Center pushing data to Supabase",
+  "main": "scheduler.js",
+  "scripts": {
+    "start": "node scheduler.js",
+    "run-all": "node run-all.js",
+    "seed-contacts": "node seed-contacts.js",
+    "news": "node agents/news-agent.js",
+    "opener": "node agents/daily-opener-agent.js",
+    "events": "node agents/event-agent.js",
+    "products": "node agents/product-news-agent.js",
+    "outreach": "node agents/outreach-agent.js",
+    "channel": "node agents/channel-agent.js"
+  },
+  "keywords": [
+    "nutanix",
+    "supabase",
+    "agents",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.2",
+    "@anthropic-ai/sdk": "^0.17.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
